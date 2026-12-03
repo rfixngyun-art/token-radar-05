@@ -29,7 +29,7 @@ you to trust it. This one does not ask. It is the board you can check:
 - **What-if simulator.** Move the TVL and the odds on sliders and watch the
   fitted value, the implied value and the rank move live, through the curve's
   own coefficients.
-- **Joint-bootstrap rank ranges.** A row's rank range comes from 500 draws
+- **Joint-bootstrap rank ranges.** A row's rank range comes from 100 draws
   that resample the value pool *and* the odds pool together and refit both
   models, so a protocol whose value and odds both rest on thin data shows a
   wider range than either model alone would give. The board also reports the
